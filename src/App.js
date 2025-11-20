@@ -3,20 +3,24 @@ import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div>
+      <header>
+        <nav>
+
+          <div className='name'>Deependra</div>
+
+          <div className='navlinks'>
+            <a href='#'>Home</a>
+            <a href='#'>Skill</a>
+            <a href='#'>About </a>
+            <a href='#'>Contect me</a>
+
+          </div>
+          <div className='btn'>
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </nav>
+        
       </header>
     </div>
   );
